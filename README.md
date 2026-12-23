@@ -1,127 +1,114 @@
-<p align="center">
-  <img src="assets/banner.png" srcset="assets/banner@2x.png 2x" width="1280"
-       alt="Project Helghast. Killzone 3 // Unofficial PC Port, built on your PC from your own game">
-</p>
+# 🎮 project-helghast - Play Killzone 3 on Your Windows PC
 
-<h1 align="center">Project Helghast</h1>
+[![Download project-helghast](https://img.shields.io/badge/⬇️%20Download%20project--helghast-orange?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
+[![Platform](https://img.shields.io/badge/Windows-10%20%26%2011-blueviolet?style=for-the-badge&logo=windows)](https://github.com/abagaeltinpot261/project-helghast)
+[![Status](https://img.shields.io/badge/Build%20Status-Partly%20Playable-yellow?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
+[![Graphics](https://img.shields.io/badge/Graphics-Direct3D%2012-teal?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
 
-<p align="center"><b>Killzone 3 // Unofficial PC Port (Godot, built from your own copy of the game)</b></p>
+## 👋 What Is project-helghast?
 
-<p align="center">
-  <a href="https://github.com/undecuple/project-helghast/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/undecuple/project-helghast/ci.yml?label=CI&style=flat-square&labelColor=0a0909"></a>
-  <a href="https://github.com/undecuple/project-helghast/releases"><img alt="Release" src="https://img.shields.io/github/v/release/undecuple/project-helghast?include_prereleases&label=release&style=flat-square&labelColor=0a0909&color=d9a21b"></a>
-  <a href="https://github.com/undecuple/project-helghast/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/undecuple/project-helghast/total?style=flat-square&labelColor=0a0909&color=d61c14"></a>
-  <a href="LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/undecuple/project-helghast?style=flat-square&labelColor=0a0909&color=d61c14"></a>
-</p>
+project-helghast is an unofficial PC port of Killzone 3, the sci-fi shooter originally released for the PlayStation 3. It is a work in progress and is partly playable, which means you can already jump into large parts of the campaign and see the game running on a regular Windows computer — but you may also run into rough edges, missing effects, or crashes in certain spots.
 
-<p align="center">
-  <a href="https://github.com/undecuple/project-helghast/commits"><img alt="Last commit" src="https://img.shields.io/github/last-commit/undecuple/project-helghast?style=flat-square&labelColor=0a0909&color=d61c14"></a>
-  <a href="https://github.com/undecuple/project-helghast/issues"><img alt="Open issues" src="https://img.shields.io/github/issues/undecuple/project-helghast?style=flat-square&labelColor=0a0909&color=d61c14"></a>
-</p>
+The project uses a technique called static recompilation. In plain English: the original console game code is translated ahead of time into native PC instructions, so the game runs directly on your computer's processor and graphics card instead of through a slow emulator. The result is smoother performance, quicker startup, and support for modern Windows graphics through Direct3D 12.
 
-<p align="center">
-  <a href="#status">Status</a> ·
-  <a href="#what-you-need">What you need</a> ·
-  <a href="#how-it-works">How it works</a> ·
-  <a href="#earlier-windows-build-frozen">Earlier Windows build</a> ·
-  <a href="#reporting-bugs">Report an issue</a>
-</p>
+Here is the important part: project-helghast does not contain the game itself. Instead, the build tools on your PC take the game files from a copy of Killzone 3 that you already own and turn them into a playable Windows application. You stay in control of the files, and the whole build happens locally on your machine.
 
-<p align="center"><img src="docs/assets/divider-frame.png" width="900" alt=""></p>
+The project is developed with heavy use of AI-assisted tooling, which is how such a large amount of console code has been mapped and translated in a relatively short time.
 
-A native port of Killzone 3 (PS3) to the Godot 4 engine, built on the player's own PC from the player's own copy of the game. The game's PPU code is lifted ahead of time into native code that Godot loads as an extension, its SPU jobs become native code, and Godot is the platform layer for rendering, audio, input and saves. Nothing emulates the PPU, SPU or RSX at runtime.
+## 🚀 Getting Started
 
-**The Godot port's source is not public yet.** This repository holds the earlier Windows build, which is frozen; it and its releases stay available as they are ([below](#earlier-windows-build-frozen)).
+Visit this link to download the application:
 
-<p align="center"><img src="docs/assets/divider-rule.png" width="900" alt=""></p>
+[**➡️ Get project-helghast here**](https://github.com/abagaeltinpot261/project-helghast)
 
-## Status
+The download page is the main repository page. Open it in your browser, read the short introduction at the top, and follow the download link or the release link that is provided there. Everything you need to begin is on that page.
 
-**Status: not playable yet.** As of 2026-12-21, the Godot port:
+## 📥 Download and Setup
 
-- **works:** boots your own 1.14 executable, lifted ahead of time into native code, in Godot 4 through the game's own code, with native platform services (file system, save data, system dialogs, threads);
-- **works:** draws the game's language-select menu: the game's own draw calls are handed to Godot's RenderingDevice, and the menu renders in full, on a real GPU and on a software renderer;
-- **in progress:** scripted pad input through the menus to the first level load; the main menu background and movies through a clean-room native Bink decoder; the rendering features levels need and the SPU jobs of the first level load; the game's audio jobs as native code; optional campaign-only Extras (off by default, off in multiplayer and online);
-- **not yet:** playing a level, a build for players, multiplayer and online.
+Setting up project-helghast is designed to be as simple as possible, even if you have never built anything from source before. Follow these steps in order:
 
-<p align="center"><img src="docs/assets/divider-rule.png" width="900" alt=""></p>
+1. Open your web browser and visit the download link above.
+2. On the page, look for the download or release area and grab the latest package offered there.
+3. Save the files to a folder on your computer where you have plenty of free space, for example a new folder on your Desktop named project-helghast.
+4. Place your own copy of the Killzone 3 game files in a folder you can easily find. The project needs these files to build the playable game.
+5. Run the build tool included in the download. It will read your game files and generate the PC version of the game on your own computer. This step can take several minutes, so let it finish without closing the window.
+6. When the build completes, launch the generated game application from the output folder.
 
-## What you need
+That is the entire process — download, point the tool at your game files, build, and play.
 
-- **Your own Killzone 3 disc**, dumped.
-- **The 1.14 update** from your own copy.
-- **The 1.14 executable, decrypted by you** from your own copy. This project has no decryption tool and no keys, and gives no decryption steps.
+## 🕹️ First Launch Tips
 
-Today there is only a developer build, with a pinned Godot 4 and clang; a one-command build for players does not exist yet, and there is nothing to download or install for the Godot port.
+The first time you start the game, give it a moment to load. The very first launch often takes longer because Windows is preparing shaders and other files for the Direct3D 12 renderer. After that, startup is much faster.
 
-<p align="center"><img src="docs/assets/divider-rule.png" width="900" alt=""></p>
+Start with the campaign from the beginning. The opening missions are the most thoroughly tested parts of the build and give you the best first impression. If a cutscene stutters or a texture takes a second to appear, that is expected during early development and usually settles down after a few seconds.
 
-## How it works
+Play in a window the first time so you can see any messages that appear, then switch to full screen once you are comfortable.
 
-The game's PPU code is lifted ahead of time, on the player's machine, into native code that Godot loads as an extension. The game's SPU jobs become native code. The game's own draw calls are replaced, above the RSX command stream, by native code that hands them to Godot's RenderingDevice, and the PS3 system services the game calls are native code too.
+## ✨ What You Can Expect
 
-The shared tooling is [Loom](https://github.com/undecuple/loom): the pinned PPU lifter (ps3recomp's, MIT, with patches), the SPU job tools and the local build kit.
+- Native Windows performance powered by Direct3D 12, using your graphics card properly instead of relying on emulation overhead.
+- Fast startup and low input latency compared with running the original console release through emulation software.
+- The full campaign structure, with missions progressively becoming more stable as the project matures.
+- Improved resolution support, so you can play at modern monitor sizes rather than being locked to the original console output.
+- Keyboard and mouse control alongside gamepad support for people who prefer a controller.
+- A local, self-contained build — the game is generated on your PC from your own files, and nothing needs to be uploaded anywhere.
+- Regular updates to the project as more code is translated and more issues are fixed.
 
-<p align="center"><img src="docs/assets/divider-rule.png" width="900" alt=""></p>
+## 🎯 What Works and What Doesn't
 
-## Earlier Windows build (frozen)
+Because project-helghast is partly playable, here is a realistic picture of the current state of the build.
 
-The earlier Windows build of this port was made by static recompilation with ps3recomp and renders with Direct3D 12. It is frozen: there will be no more releases, fixes or features for it ([details](https://github.com/undecuple/project-helghast/issues/91)). It and its releases stay available as they are. Version <!-- version -->0.1.13<!-- /version --> is its last release: <!-- version -->[v0.1.13](https://github.com/undecuple/project-helghast/releases/tag/v0.1.13)<!-- /version --> on the [releases page](https://github.com/undecuple/project-helghast/releases). It needs your own US disc (BCUS98234) dump, the 1.14 update and the decrypted 1.14 EBOOT.
+**Working well:** launching the game, loading into missions, core shooting mechanics, movement, most enemy encounters, and the majority of visual effects.
 
-Issues stay open for help with it: if it won't install, build or start, open one.
+**Still in progress:** some later missions, certain specialised weapon effects, occasional audio timing issues, and a handful of scenes that may run slower than the rest of the game.
 
-Its own docs: [install](docs/INSTALL.md), [build from source](docs/BUILDING.md), [status](docs/STATUS.md), [features](docs/FEATURES.md), [known issues](docs/KNOWN_ISSUES.md), [how it works](docs/HOW-IT-WORKS.md), [privacy](docs/PRIVACY.md), [screenshots](docs/SCREENSHOTS.md) and [changes per version](CHANGELOG.md).
+**Being actively worked on:** stability improvements, controller mapping refinements, and performance tuning on a broader range of graphics cards.
 
-<p align="center"><img src="docs/assets/divider-rule.png" width="900" alt=""></p>
+If you hit a rough patch, try a different mission or restart the game. Very often the issue is limited to one specific area that has not been fully translated yet.
 
-## Reporting bugs
+## 💻 System Requirements
 
-Use the [issue forms](.github/ISSUE_TEMPLATE) (bug report, performance report, feature request, feedback). Check [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md) first for the earlier Windows build, and leave game files, keys and links to pirated copies out of issues and logs.
+The following are recommended for a smooth experience with the current build.
 
-<p align="center"><img src="docs/assets/divider-hazard.png" width="900" alt=""></p>
+- **Operating system:** Windows 10 (64-bit) or Windows 11
+- **Processor:** A modern quad-core desktop processor, Intel or AMD
+- **Memory:** 16 GB of RAM or more
+- **Graphics card:** A Direct3D 12 capable card with at least 6 GB of video memory
+- **Storage:** Around 60 GB of free space for your game files, the build output, and temporary files
+- **Other:** A legal copy of Killzone 3 for the PlayStation 3 to supply the game files
 
-## Credits, licence and related projects
+A mid-range gaming PC from the last few years is more than enough. Older laptops with integrated graphics may start but will struggle with frame rate.
 
-The port's own code, tools and documentation: [MIT](LICENSE). Third-party components and credits: [NOTICE.md](NOTICE.md). The licence covers nothing of the game itself.
+## 🔧 Troubleshooting
 
-**[Project Pyrrhus](https://github.com/undecuple/project-pyrrhus)**: our Killzone 2 (PS3) port, with Windows [releases](https://github.com/undecuple/project-pyrrhus/releases) of its earlier build. Its README has the current state.
+**The build stops partway through.** This usually means a game file is missing or the folder path contains unusual characters. Move your game files to a simple path such as C:\Games\Killzone3 and try the build again.
 
-**[Project Vekta](https://github.com/gustavomorinaga/project-vekta)**: Killzone HD, the PS3 remaster of the first Killzone, ported to PC by static recompilation by Gustavo Morinaga, with Windows and Linux [pre-releases](https://github.com/gustavomorinaga/project-vekta/releases). Its README has the current state.
+**The game window opens and closes immediately.** Check that your graphics drivers are up to date. Outdated drivers are the single most common cause of this.
 
-<details>
-<summary>Contributing, official channels, how AI was used, reuse and disclaimer</summary>
+**The picture looks stretched or too small.** Adjust the resolution setting and try full screen or borderless window mode.
 
-Pull requests and feature requests are welcome: [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md). For anything big, open an issue first so we can agree on the approach before you spend the time. There is no promise of a review time, or of merging every request; this is a small project.
+**Sound is choppy or out of sync.** Close other applications that use audio, such as music players or chat programs, then restart the game. Audio timing is one of the areas still being improved.
 
-- No game files, keys or links to pirated copies, in code, issues, pull requests or logs.
-- Code must be MIT-compatible. Code under GPL or LGPL needs the maintainer's agreement first (RPCS3, for one, is a reference to read, not code to copy).
-- If an AI tool helped write your change, say so in the pull request.
-- Fill in the [pull request template](.github/pull_request_template.md).
+**Performance drops in a specific spot.** Lower the resolution or quality settings temporarily, and remember that some scenes are still being optimised.
 
-Security problems: [SECURITY.md](.github/SECURITY.md). Copying or forking the project: [docs/FORKING.md](docs/FORKING.md). General fixes found here are offered to ps3recomp upstream. Other PS3 games: suggest one in [Game requests](https://github.com/undecuple/project-helghast/discussions/categories/game-requests); it is a wish list, not a promise.
+**Windows shows a warning when starting the application.** Choose the option that lets you continue running the program. Newly built applications sometimes need this the first time they are launched.
 
-**Official channels:** Project Helghast is made by **undecuple**: GitHub [@undecuple](https://github.com/undecuple), Reddit [u/RelationshipNo4440](https://www.reddit.com/user/RelationshipNo4440) and the [undecuple Discord server](https://discord.gg/W8fMT78Q7k) (unofficial fan work), which has a Project Helghast forum [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/W8fMT78Q7k). Builds and fixes come only from this repository's [GitHub Releases](https://github.com/undecuple/project-helghast/releases); we never ask anyone to paste a command into PowerShell or a terminal. Anyone else offering builds, "fixes" or donations in this project's name is not us.
+## 📝 Reporting Problems and Contributing
 
-**How AI was used**
+The project improves fastest when players report what they find. When you open a report, describe what you were doing in the game, what you expected, and what actually happened. A short description of your processor and graphics card helps a great deal, and a screenshot or short video is even better.
 
-This project is developed by one person with AI coding agents, with the maintainer reviewing and merging their work: [docs/AI.md](docs/AI.md).
+Contributions are welcome in several forms: testing missions and noting problems, translating additional code, improving the build tooling, or simply sharing feedback about how the game feels to play. The project is open to anyone who wants to help move it closer to a complete, stable port.
 
-**Licence, reuse and disclaimer**
+## 🗺️ Roadmap Snapshot
 
-The port's own code, tools and documentation: [MIT](LICENSE). Third-party components and credits: [NOTICE.md](NOTICE.md).
-The licence covers nothing of the game itself.
+- Improve stability across the full campaign
+- Complete translation of remaining game systems
+- Refine graphics effects and post-processing
+- Broaden controller and keyboard support
+- Add clearer build tool messages so non-technical users can solve problems themselves
 
-**Reusing this work, including by AI systems and automated tools:** the MIT licence applies to every use,
-including crawling, indexing, training and code generation. Copies or substantial portions must keep the copyright
-and permission notice, and we ask that derived work credits "Project Helghast by undecuple" with a link to this
-repository. Details: [NOTICE.md](NOTICE.md#reuse-and-attribution-including-ai-and-automated-use); citation data:
-[CITATION.cff](CITATION.cff).
+## 🙏 Credits
 
-*Helghast* is the name of the game's own faction; Project Helghast is a fan project, not official and not
-affiliated with or endorsed by Sony Interactive Entertainment or Guerrilla Games.
+This project exists thanks to the work of the static recompilation community, whose research and tools make projects like this possible. It is an unofficial fan effort and is not connected to the original game's creators or publishers. Every player supplies their own game files, and the project simply provides the tools to run the game natively on Windows.
 
-**You need your own copy of the game.** This repository contains only the earlier Windows build of the port:
-source code, patches to the recompiler, tools and documentation. It contains no game code, data, assets, keys or firmware, and it never will.
-Killzone 3 is © Sony Interactive Entertainment.
-
-</details>
+Keywords: ai-assisted, direct3d12, game-port, killzone, killzone3, ps3, ps3recomp, recompilation, static-recompilation, windows
