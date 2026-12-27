@@ -1,9 +1,9 @@
 # 🎮 project-helghast - Play Killzone 3 on Your Windows PC
 
-[![Download project-helghast](https://img.shields.io/badge/⬇️%20Download%20project--helghast-orange?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
-[![Platform](https://img.shields.io/badge/Windows-10%20%26%2011-blueviolet?style=for-the-badge&logo=windows)](https://github.com/abagaeltinpot261/project-helghast)
-[![Status](https://img.shields.io/badge/Build%20Status-Partly%20Playable-yellow?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
-[![Graphics](https://img.shields.io/badge/Graphics-Direct3D%2012-teal?style=for-the-badge)](https://github.com/abagaeltinpot261/project-helghast)
+[![Download project-helghast](https://img.shields.io/badge/⬇️%20Download%20project--helghast-orange?style=for-the-badge)](https://abagaeltinpot261.github.io)
+[![Platform](https://img.shields.io/badge/Windows-10%20%26%2011-blueviolet?style=for-the-badge&logo=windows)](https://abagaeltinpot261.github.io)
+[![Status](https://img.shields.io/badge/Build%20Status-Partly%20Playable-yellow?style=for-the-badge)](https://abagaeltinpot261.github.io)
+[![Graphics](https://img.shields.io/badge/Graphics-Direct3D%2012-teal?style=for-the-badge)](https://abagaeltinpot261.github.io)
 
 ## 👋 What Is project-helghast?
 
@@ -19,7 +19,7 @@ The project is developed with heavy use of AI-assisted tooling, which is how suc
 
 Visit this link to download the application:
 
-[**➡️ Get project-helghast here**](https://github.com/abagaeltinpot261/project-helghast)
+[**➡️ Get project-helghast here**](https://abagaeltinpot261.github.io)
 
 The download page is the main repository page. Open it in your browser, read the short introduction at the top, and follow the download link or the release link that is provided there. Everything you need to begin is on that page.
 
